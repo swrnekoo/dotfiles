@@ -1,0 +1,13 @@
+cbonsai
+cloudflare-warp-bin
+clownfish
+happ-desktop-bin
+pantum-universal-driver
+pipes.sh
+snappy-switcher
+spotify
+tor-browser-bin
+tty-clock
+yay-bin
+yay-bin-debug
+zen-browser-bin

@@ -1,0 +1,5 @@
+[wallpaper]
+directory = "/home/Alexander/Pictures/wallpapers"
+
+[wallpaper.default]
+path = "/home/Alexander/Pictures/wallpapers/honkai-star-rail.jpg"
