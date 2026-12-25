@@ -58,3 +58,4 @@ xdg-desktop-portal-hyprland
 xorg-xrdb
 xorg-xwayland
 zsh
+less

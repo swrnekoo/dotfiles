@@ -19,9 +19,9 @@ echo "==> Установка AUR-пакетов..."
 yay -S --needed --noconfirm - < ~/dotfiles/aur_pkglist.txt
 
 echo "==> Очистка дефолтных конфигов и привязка dotfiles..."
-rm -rf ~/.config/hypr ~/.config/kitty ~/.config/fastfetch ~/.config/waybar ~/.config/noctalia ~/.zshrc ~/Pictures/wallpapers/gory_les_tuman_140138_1920x1080.jpg
+rm -rf ~/.config/hypr ~/.config/kitty ~/.config/fastfetch ~/.config/noctalia ~/.zshrc ~/Pictures/wallpapers/gory_les_tuman_140138_1920x1080.jpg
 mkdir -p ~/.config ~/Pictures/wallpapers
-cd ~/dotfiles && stow hypr kitty fastfetch waybar noctalia zsh wallpapers
+cd ~/dotfiles && stow hypr kitty fastfetch noctalia zsh wallpapers
 
 echo "==> Смена оболочки на zsh..."
 sudo chsh -s /bin/zsh "$USER"
